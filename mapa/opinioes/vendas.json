@@ -1,0 +1,8 @@
+[
+{"unit":"uPedido","gravidade":3,"problema":"GravarPedido grava pedido, itens e baixa estoque sem validar nem transação; Total vem da tela sem recálculo"},
+{"unit":"uDevolucao","gravidade":3,"problema":"Devolver soma estoque sem conferir se o produto/qtd foi vendido no pedido; erros ficam engolidos"},
+{"unit":"uConsultaPedido","gravidade":3,"problema":"CancelarPedido não estorna estoque nem título e engole qualquer erro em except vazio"},
+{"unit":"uComissao","gravidade":2,"problema":"ComissaoVendedor não filtra vendedor nem exclui pedidos CANCELADO; Mes concatenado no SQL"},
+{"unit":"uVendaCaixa","gravidade":2,"problema":"DescontoCaixa duplica a regra de uDesconto com percentuais e limite diferentes (5% e R$10 fixo)"},
+{"unit":"uPromocao","gravidade":1,"problema":"Promoção fixa no código para produtos 3 e 4 na data 25/11 em diante, sem cadastro nem validação de preço"}
+]

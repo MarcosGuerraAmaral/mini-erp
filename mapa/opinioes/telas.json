@@ -1,0 +1,6 @@
+[{"unit":"uFrmPedido","gravidade":3,"problema":"btnFecharClick calcula desconto, imposto por UF e frete na tela, truncando centavos"},
+{"unit":"uFrmPedido","gravidade":3,"problema":"Cliente acima do limite só gera aviso e o pedido é gravado mesmo assim"},
+{"unit":"uFrmPedido","gravidade":2,"problema":"Estoque insuficiente só avisa e o item é adicionado; qtd não é validada (zero ou negativa)"},
+{"unit":"uFrmFrenteCaixa","gravidade":2,"problema":"Desconto do caixa (DescontoCaixa, arredonda) difere do desconto do pedido (trunca, por tipo de cliente)"},
+{"unit":"uFrmFrenteCaixa","gravidade":2,"problema":"btnFinalizar grava venda sem validar qtd e sem checar estoque; cliente 6 fixo no código"},
+{"unit":"uFrmFinanceiro","gravidade":2,"problema":"btnReceberClick calcula juros na tela, mas BaixarTitulo(id) não recebe o valor calculado"}]
