@@ -29,7 +29,11 @@ var
 begin
   if Conexao <> nil then
     Exit;
+  {$IFDEF WINDOWS}
+  SQLiteDefaultLibrary := 'sqlite3.dll';
+  {$ELSE}
   SQLiteDefaultLibrary := '/usr/lib/libsqlite3.dylib';
+  {$ENDIF}
   Conexao := TSQLite3Connection.Create(nil);
   Transacao := TSQLTransaction.Create(nil);
   Conexao.DatabaseName := PastaDados + 'erp.db';
