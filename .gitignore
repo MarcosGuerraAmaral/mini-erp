@@ -9,3 +9,10 @@ backup/
 erp.exe
 sqlite3.dll
 aprendizado/diario/
+testes/testes
+testes/testes.exe
+testes/atual.txt
+testes/lib/
+testes/testes_win.lpr
+testes/testes_win.lpi
+testes/build.log

@@ -1,8 +1,3 @@
 [
-{"unit":"uCliente","gravidade":3,"problema":"SalvarCliente engole exceção e sempre retorna True; nome vazio e limite negativo gravam sem validar"},
-{"unit":"uFuncionario","gravidade":3,"problema":"Senha gravada em texto puro; exceção engolida, retorna True mesmo se falhar; sem validar nome e salário"},
-{"unit":"uCupom","gravidade":3,"problema":"Desconto sem limite (aceita >100 ou negativo); exceção engolida e Result sempre True"},
-{"unit":"uCampanha","gravidade":2,"problema":"Desconto não validado (0-100) e início/fim sem checar datas; produto_id inválido vira 0"},
-{"unit":"uProduto","gravidade":2,"problema":"Grava preço, custo e estoque negativos ou textos inválidos como 0, sem validar nem comparar custo com preço"},
-{"unit":"uContaPagar","gravidade":2,"problema":"Grava valor 0 se texto inválido, vencimento como texto livre e campo pago sem validação"}
+{"unit":"uFuncionario","gravidade":3,"problema":"Dados de partida (uBanco_Estrutura.pas:130-132) gravam senhas em texto puro ('1234', 'abc') e o MD5 só é aplicado ao gravar pelo cadastro; senha digitada com 32 caracteres hex minúsculos é gravada sem hash (exceção, nome e salário já resolvidos)"}
 ]
