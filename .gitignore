@@ -16,3 +16,8 @@ testes/lib/
 testes/testes_win.lpr
 testes/testes_win.lpi
 testes/build.log
+api/api
+api/api.exe
+api/lib/
+api/build.log
+api/servidor.log
