@@ -6,3 +6,5 @@ dados/
 *.res
 *.lps
 backup/
+erp.exe
+sqlite3.dll
